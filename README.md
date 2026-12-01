@@ -21,7 +21,6 @@ I developed a web application during my final-year CESI internship at Biteye Gro
 <p align="center"><img src="assets/screens/dashboard-desktop.webp" width="88%" alt="Dashboard with summary tiles and charts"></p>
 <p align="center"><img src="assets/screens/dashboard-dark-desktop.webp" width="88%" alt="Dashboard in dark mode"></p>
 <p align="center"><img src="assets/screens/sales-desktop.webp" width="88%" alt="Sales overview with revenue charts"></p>
-<p align="center"><img src="assets/screens/tutorials-desktop.webp" width="88%" alt="Tutorials library"></p>
 
 ## On mobile
 
